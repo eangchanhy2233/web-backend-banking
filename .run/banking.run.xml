@@ -1,6 +1,6 @@
 <component name="ProjectRunConfigurationManager">
   <configuration default="false" name="banking" type="Application" factoryName="Application">
-    <option name="MAIN_CLASS_NAME" value="Chanthy.spring.banking.BankingApplication" />
+    <option name="MAIN_CLASS_NAME" value="chanthy.spring.banking.BankingApplication" />
     <method v="2">
       <option name="Make" enabled="true" />
     </method>
